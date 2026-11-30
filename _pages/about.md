@@ -23,6 +23,7 @@ My research focuses on **natural language processing** and **machine learning**.
   - PhD supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
+  - Undergraduate advisor: Professor Junxian He
 - **Honors:** Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 ## Research Experience
@@ -35,19 +36,19 @@ My research focuses on **natural language processing** and **machine learning**.
 
 ## Publications
 
-My name is highlighted in **bold** for first-author publications.
+My name is highlighted in **bold**.
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**<br/>
    **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He<br/>
-   *arXiv*, 2025. &nbsp; [arXiv](https://arxiv.org/abs/2505.19641) &nbsp;·&nbsp; [Code](https://github.com/MiniMax-AI/SynLogic)
+   *arXiv*, 2025. **First author.** &nbsp; [arXiv](https://arxiv.org/abs/2505.19641) &nbsp;·&nbsp; [Code](https://github.com/MiniMax-AI/SynLogic)
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding**<br/>
    **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He<br/>
-   *arXiv*, 2025. &nbsp; [arXiv](https://arxiv.org/abs/2503.18435) &nbsp;·&nbsp; [Code](https://github.com/hkust-nlp/Vision4Chart)
+   *arXiv*, 2025. **First author.** &nbsp; [arXiv](https://arxiv.org/abs/2503.18435) &nbsp;·&nbsp; [Code](https://github.com/hkust-nlp/Vision4Chart)
 
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**<br/>
    **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He<br/>
-   *EMNLP 2024*. &nbsp; [arXiv](https://arxiv.org/abs/2407.08582) &nbsp;·&nbsp; [Code](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
+   *EMNLP 2024*. **First author.** &nbsp; [arXiv](https://arxiv.org/abs/2407.08582) &nbsp;·&nbsp; [Code](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane)
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**<br/>
    Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He<br/>
